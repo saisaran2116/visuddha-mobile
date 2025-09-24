@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Viśuddha</string>
+    <string name="app_tagline">Trace Your Herbs, Trust Your Source</string>
+    
+    <!-- Navigation -->
+    <string name="nav_new_collection">New Collection</string>
+    <string name="nav_pending_uploads">Pending Uploads</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile &amp; Settings</string>
+    
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="role">Role</string>
+    <string name="farmer">Farmer</string>
+    <string name="collector">Wild Collector</string>
+    
+    <!-- Collection Flow -->
+    <string name="select_herb">Select Herb Species</string>
+    <string name="capture_location">Capture Location</string>
+    <string name="take_photos">Take Photos</string>
+    <string name="quality_metrics">Quality Metrics</string>
+    <string name="review_submit">Review &amp; Submit</string>
+    
+    <!-- Status -->
+    <string name="synced">Synced</string>
+    <string name="pending">Pending</string>
+    <string name="error">Error</string>
+    <string name="offline">Offline</string>
+    <string name="online">Online</string>
+    
+    <!-- Common -->
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="done">Done</string>
+    
+    <!-- Quality Metrics -->
+    <string name="moisture_percentage">Moisture %</string>
+    <string name="notes">Notes</string>
+    <string name="quantity">Quantity (kg)</string>
+    
+    <!-- Connectivity -->
+    <string name="no_internet">No Internet Connection</string>
+    <string name="sync_pending">Sync Pending</string>
+    <string name="sync_complete">Sync Complete</string>
+    
+    <!-- Rural Environment -->
+    <string name="rural_detected">Rural area detected</string>
+    <string name="low_bandwidth">Low bandwidth detected</string>
+    <string name="sms_sync_recommended">SMS sync recommended</string>
+    <string name="connection_quality">Connection Quality</string>
+</resources>
